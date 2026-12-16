@@ -1,0 +1,93 @@
+{
+  "largura": 4,
+  "altura": 3,
+  "pixelHa": 6.25,
+  "limiarPerda": 0.25,
+  "limiarNuvemPct": 50,
+  "pixels": [
+    {
+      "linha": 0,
+      "coluna": 0,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 0,
+      "coluna": 1,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 80
+    },
+    {
+      "linha": 0,
+      "coluna": 2,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 0,
+      "coluna": 3,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 1,
+      "coluna": 0,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 1,
+      "coluna": 1,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 1,
+      "coluna": 2,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.3,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 1,
+      "coluna": 3,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.3,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 2,
+      "coluna": 0,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.62,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 2,
+      "coluna": 1,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 2,
+      "coluna": 2,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.78,
+      "nuvemPct": 5
+    },
+    {
+      "linha": 2,
+      "coluna": 3,
+      "ndviAntes": 0.8,
+      "ndviDepois": 0.3,
+      "nuvemPct": 5
+    }
+  ]
+}
